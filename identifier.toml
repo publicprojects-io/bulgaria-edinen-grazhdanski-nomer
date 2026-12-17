@@ -1,0 +1,33 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "bulgaria-edinen-grazhdanski-nomer"
+crate = "bulgaria-edinen-grazhdanski-nomer"
+owner_team = "publicprojects-io/bulgaria-edinen-grazhdanski-nomer-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["8032056031", "ok"],
+    ["8032056032", "checksum"],
+    ["8013326031", "date"],
+    ["803205603", "length"],
+    ["803205603x", "characters"],
+]
+
+[country]
+name = "България"
+name_en = "Bulgaria"
+iso = "BG"
+
+[identifier]
+name = "Единен граждански номер (ЕГН) / Edinen grazhdanski nomer (EGN)"
+name_en = "Uniform Civil Number (EGN)"
+reference_title = "Unique citizenship number"
+reference_url = "https://en.wikipedia.org/wiki/Unique_citizenship_number"
+description = "Ten digits in the form YYMMDD-RRRGC: the first six encode the date of birth (with a month offset of +20 for 19th-century births and +40 for 21st-century births), three regional/serial digits, a gender digit (even for male, odd for female), and a weighted Modulus-10 check digit."
+where_found = "Bulgarian national identity card (Лична карта), passport, driving licence, and birth certificate."
+format = "10 digits: the first 6 are the date of birth (YYMMDD), the next 3 encode area and birth order (ninth digit even for boy, odd for girl), and the tenth is a check digit."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateBulgariaEdinenGrazhdanskiNomer"

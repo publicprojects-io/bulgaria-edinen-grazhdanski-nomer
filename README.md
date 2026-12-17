@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/bulgaria-edinen-grazhdanski-nomer-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/bulgaria-edinen-grazhdanski-nomer-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/bulgaria-edinen-grazhdanski-nomer-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Unique citizenship number](https://en.wikipedia.org/wiki/Unique_citizenship_number)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`bulgaria-edinen-grazhdanski-nomer-c`](bulgaria-edinen-grazhdanski-nomer-c/) | [README](bulgaria-edinen-grazhdanski-nomer-c/README.md) | [spec](bulgaria-edinen-grazhdanski-nomer-c/spec/index.md) |
-| C++ | [`bulgaria-edinen-grazhdanski-nomer-cpp`](bulgaria-edinen-grazhdanski-nomer-cpp/) | [README](bulgaria-edinen-grazhdanski-nomer-cpp/README.md) | [spec](bulgaria-edinen-grazhdanski-nomer-cpp/spec/index.md) |
-| C# | [`bulgaria-edinen-grazhdanski-nomer-csharp`](bulgaria-edinen-grazhdanski-nomer-csharp/) | [README](bulgaria-edinen-grazhdanski-nomer-csharp/README.md) | [spec](bulgaria-edinen-grazhdanski-nomer-csharp/spec/index.md) |
-| Elixir | [`bulgaria-edinen-grazhdanski-nomer-elixir`](bulgaria-edinen-grazhdanski-nomer-elixir/) | [README](bulgaria-edinen-grazhdanski-nomer-elixir/README.md) | [spec](bulgaria-edinen-grazhdanski-nomer-elixir/spec/index.md) |
-| Go | [`bulgaria-edinen-grazhdanski-nomer-go`](bulgaria-edinen-grazhdanski-nomer-go/) | [README](bulgaria-edinen-grazhdanski-nomer-go/README.md) | [spec](bulgaria-edinen-grazhdanski-nomer-go/spec/index.md) |
-| Java | [`bulgaria-edinen-grazhdanski-nomer-java`](bulgaria-edinen-grazhdanski-nomer-java/) | [README](bulgaria-edinen-grazhdanski-nomer-java/README.md) | [spec](bulgaria-edinen-grazhdanski-nomer-java/spec/index.md) |
-| JavaScript | [`bulgaria-edinen-grazhdanski-nomer-javascript`](bulgaria-edinen-grazhdanski-nomer-javascript/) | [README](bulgaria-edinen-grazhdanski-nomer-javascript/README.md) | [spec](bulgaria-edinen-grazhdanski-nomer-javascript/spec/index.md) |
-| Kotlin | [`bulgaria-edinen-grazhdanski-nomer-kotlin`](bulgaria-edinen-grazhdanski-nomer-kotlin/) | [README](bulgaria-edinen-grazhdanski-nomer-kotlin/README.md) | [spec](bulgaria-edinen-grazhdanski-nomer-kotlin/spec/index.md) |
-| PHP | [`bulgaria-edinen-grazhdanski-nomer-php`](bulgaria-edinen-grazhdanski-nomer-php/) | [README](bulgaria-edinen-grazhdanski-nomer-php/README.md) | [spec](bulgaria-edinen-grazhdanski-nomer-php/spec/index.md) |
-| Python | [`bulgaria-edinen-grazhdanski-nomer-python`](bulgaria-edinen-grazhdanski-nomer-python/) | [README](bulgaria-edinen-grazhdanski-nomer-python/README.md) | [spec](bulgaria-edinen-grazhdanski-nomer-python/spec/index.md) |
-| Ruby | [`bulgaria-edinen-grazhdanski-nomer-ruby`](bulgaria-edinen-grazhdanski-nomer-ruby/) | [README](bulgaria-edinen-grazhdanski-nomer-ruby/README.md) | [spec](bulgaria-edinen-grazhdanski-nomer-ruby/spec/index.md) |
-| Rust | [`bulgaria-edinen-grazhdanski-nomer-rust`](bulgaria-edinen-grazhdanski-nomer-rust/) | [README](bulgaria-edinen-grazhdanski-nomer-rust/README.md) | [spec](bulgaria-edinen-grazhdanski-nomer-rust/spec/index.md) |
-| Swift | [`bulgaria-edinen-grazhdanski-nomer-swift`](bulgaria-edinen-grazhdanski-nomer-swift/) | [README](bulgaria-edinen-grazhdanski-nomer-swift/README.md) | [spec](bulgaria-edinen-grazhdanski-nomer-swift/spec/index.md) |
-| TypeScript | [`bulgaria-edinen-grazhdanski-nomer-typescript`](bulgaria-edinen-grazhdanski-nomer-typescript/) | [README](bulgaria-edinen-grazhdanski-nomer-typescript/README.md) | [spec](bulgaria-edinen-grazhdanski-nomer-typescript/spec/index.md) |
-| Zig | [`bulgaria-edinen-grazhdanski-nomer-zig`](bulgaria-edinen-grazhdanski-nomer-zig/) | [README](bulgaria-edinen-grazhdanski-nomer-zig/README.md) | [spec](bulgaria-edinen-grazhdanski-nomer-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/bulgaria-edinen-grazhdanski-nomer`](https://github.com/publicprojects-io/bulgaria-edinen-grazhdanski-nomer),
+administered by the `publicprojects-io/bulgaria-edinen-grazhdanski-nomer-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

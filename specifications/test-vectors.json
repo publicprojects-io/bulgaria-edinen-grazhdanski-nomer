@@ -1,0 +1,93 @@
+{
+  "identifier": "bulgaria-edinen-grazhdanski-nomer",
+  "crate": "bulgaria-edinen-grazhdanski-nomer",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "7523169263",
+      "expected": "Ok",
+      "compact": "7523169263"
+    },
+    {
+      "id": "TV-2",
+      "input": "8032056031",
+      "expected": "Ok",
+      "compact": "8032056031"
+    },
+    {
+      "id": "TV-3",
+      "input": "8032056032",
+      "expected": "Checksum",
+      "compact": "8032056032"
+    },
+    {
+      "id": "TV-4",
+      "input": "8013326031",
+      "expected": "Date",
+      "compact": "8013326031"
+    },
+    {
+      "id": "TV-5",
+      "input": "803205603",
+      "expected": "Length",
+      "compact": "803205603"
+    },
+    {
+      "id": "TV-6",
+      "input": "803205603x",
+      "expected": "Characters",
+      "compact": "803205603x"
+    },
+    {
+      "id": "TV-7",
+      "input": "9921010012",
+      "expected": "Ok",
+      "compact": "9921010012"
+    },
+    {
+      "id": "TV-8",
+      "input": "0042290016",
+      "expected": "Ok",
+      "compact": "0042290016"
+    },
+    {
+      "id": "TV-9",
+      "input": "7501010010",
+      "expected": "Ok",
+      "compact": "7501010010"
+    },
+    {
+      "id": "TV-10",
+      "input": "0022290016",
+      "expected": "Date",
+      "compact": "0022290016"
+    },
+    {
+      "id": "TV-11",
+      "input": "7523169264",
+      "expected": "Checksum",
+      "compact": "7523169264"
+    },
+    {
+      "id": "TV-12",
+      "input": "§523169263",
+      "expected": "Characters",
+      "compact": "§523169263"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "7523169263",
+      "compact": "7523169263"
+    }
+  ]
+}
