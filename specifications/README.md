@@ -1,7 +1,7 @@
 ---
 title: "bulgaria-edinen-grazhdanski-nomer-with-specifications"
 identifier: bulgaria-edinen-grazhdanski-nomer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

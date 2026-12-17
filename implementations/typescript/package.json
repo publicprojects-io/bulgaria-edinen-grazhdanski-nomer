@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/bulgaria-edinen-grazhdanski-nomer-with-typescript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Uniform Civil Number (EGN) of Bulgaria: format, embedded date and check digit where published.",
   "keywords": [
     "national-identifier",

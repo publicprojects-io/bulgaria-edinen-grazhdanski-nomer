@@ -1,7 +1,7 @@
 ---
 title: "Specification: Uniform Civil Number (EGN) (Bulgaria)"
 identifier: bulgaria-edinen-grazhdanski-nomer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Uniform Civil Number (EGN) — Единен граждански номер (ЕГН) / Edinen grazhdanski nomer (EGN) |
 | Country | Bulgaria (България), ISO 3166 code `BG` |
 | Slug | `bulgaria-edinen-grazhdanski-nomer` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`bulgaria-edinen-grazhdanski-nomer`](https://github.com/publicprojects-io/bulgaria-edinen-grazhdanski-nomer/tree/main/implementations/rust) (Rust) |
 

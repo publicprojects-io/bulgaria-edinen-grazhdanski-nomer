@@ -1,7 +1,7 @@
 ---
 title: "Traceability: Uniform Civil Number (EGN) (Bulgaria)"
 identifier: bulgaria-edinen-grazhdanski-nomer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

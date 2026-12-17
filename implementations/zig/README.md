@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `bulgaria_edinen_grazhdanski_nomer`:
 
 ```sh
-zig fetch --save=bulgaria_edinen_grazhdanski_nomer https://github.com/publicprojects-io/bulgaria-edinen-grazhdanski-nomer/releases/download/implementations/zig/v0.1.0/bulgaria-edinen-grazhdanski-nomer-with-zig-0.1.0.tar.gz
+zig fetch --save=bulgaria_edinen_grazhdanski_nomer https://github.com/publicprojects-io/bulgaria-edinen-grazhdanski-nomer/releases/download/implementations/zig/v0.1.1/bulgaria-edinen-grazhdanski-nomer-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

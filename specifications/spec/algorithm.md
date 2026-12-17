@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Uniform Civil Number (EGN) (Bulgaria)"
 identifier: bulgaria-edinen-grazhdanski-nomer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -220,5 +220,5 @@ function is_calendar_date(year, month, day):
 
 ## Source
 
-The reference implementation is section `bulgaria-edinen-grazhdanski-nomer` of `generator/defs/bulgaria-edinen-grazhdanski-nomer/defs/rust.rs` in the Rust
+The reference implementation is section `bulgaria-edinen-grazhdanski-nomer` of `bulgaria-edinen-grazhdanski-nomer/defs/rust.rs` in the Rust
 generator, emitted as the crate [`bulgaria-edinen-grazhdanski-nomer`](https://github.com/publicprojects-io/bulgaria-edinen-grazhdanski-nomer/tree/main/implementations/rust).
